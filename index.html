@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerâmica Artesanal | Design Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (via CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">CERÂMICA<span>STUDIO</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i data-lucide="menu"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content" data-reveal="left">
+                <h1>Arte moldada em <br><span>cada detalhe</span></h1>
+                <p>Peças exclusivas feitas à mão para transformar seu ambiente com elegância e simplicidade.</p>
+                <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+            </div>
+            <div class="hero-image" data-reveal="right">
+                <img src="assets/images/product-1.jpg" alt="Conjunto de Cerâmica Artesanal">
+            </div>
+        </main>
+
+        <!-- Catalogo Section -->
+        <section id="catalogo" class="catalogo">
+            <div class="section-title" data-reveal="bottom">
+                <h2>Nosso Catálogo</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="grid-container">
+                <div class="card" data-reveal="bottom">
+                    <div class="card-img">
+                        <img src="assets/images/product-1.jpg" alt="Peça 1">
+                    </div>
+                    <div class="card-info">
+                        <h3>Coleção Terra</h3>
+                        <p>Minimalismo e texturas naturais.</p>
+                    </div>
+                </div>
+                <div class="card" data-reveal="bottom" data-delay="0.2s">
+                    <div class="card-img">
+                        <img src="assets/images/product-2.jpg" alt="Peça 2">
+                    </div>
+                    <div class="card-info">
+                        <h3>Set Café Moderno</h3>
+                        <p>Funcionalidade com design orgânico.</p>
+                    </div>
+                </div>
+                <div class="card" data-reveal="bottom" data-delay="0.4s">
+                    <div class="card-img">
+                        <img src="assets/images/product-3.jpg" alt="Peça 3">
+                    </div>
+                    <div class="card-info">
+                        <h3>Bowls Artesanais</h3>
+                        <p>Elegância em cada refeição.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Nós Section -->
+        <section id="sobre" class="sobre">
+            <div class="sobre-container">
+                <div class="sobre-image" data-reveal="left">
+                    <img src="assets/images/product-2.jpg" alt="Processo Artesanal">
+                </div>
+                <div class="sobre-text" data-reveal="right">
+                    <h2>Sobre Nós</h2>
+                    <p>Nascido da paixão pelo trabalho manual, nosso estúdio busca resgatar a conexão entre a terra e o cotidiano. Cada peça é única, carregando as marcas das mãos que a moldaram e a alma de um processo artesanal lento e cuidadoso.</p>
+                    <p>Utilizamos materiais sustentáveis e técnicas ancestrais aliadas a um design contemporâneo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Localização Section -->
+        <section id="localizacao" class="localizacao">
+            <div class="section-title" data-reveal="bottom">
+                <h2>Localização</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="map-container" data-reveal="bottom">
+                <div class="map-placeholder">
+                    <i data-lucide="map-pin"></i>
+                    <p>Rua das Artes, 123 - Vila Madalena, São Paulo - SP</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section id="contato" class="contato">
+            <div class="contato-container">
+                <div class="contato-info" data-reveal="left">
+                    <h2>Entre em Contato</h2>
+                    <p>Tem alguma dúvida ou quer encomendar uma peça personalizada? Fale conosco!</p>
+                    <ul class="contact-list">
+                        <li><i data-lucide="mail"></i> contato@ceramicastudio.com</li>
+                        <li><i data-lucide="phone"></i> (11) 98765-4321</li>
+                        <li><i data-lucide="instagram"></i> @ceramicastudio</li>
+                    </ul>
+                </div>
+                <form class="contact-form" data-reveal="right">
+                    <input type="text" placeholder="Nome Completo" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cerâmica Studio. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
